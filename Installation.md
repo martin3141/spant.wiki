@@ -29,6 +29,8 @@ To test the package has been loaded, try running the following commands to obtai
     mrs_data <- read_mrs(fname, format = "spar_sdat")
     plot(mrs_data, xlim = c(5, 0.5))
 
+The following plot should now be visible in the lower right panel:
+
 ![](https://github.com/martin3141/spant/blob/master/README-import-1.png)
 
 At this stage the package is installed, to get a full listing of spant functions type:
