@@ -4,7 +4,7 @@ To use spant, first install the latest version of R from:
 
 https://cran.rstudio.com/
 
-If you're new to R, I also recommend you install RStudio - which gives a nice graphical interface for working with R scripts and packages:
+If you're new to R, I also recommend you install RStudio - which gives a modern graphical interface for working with R scripts and packages:
 
 https://www.rstudio.com/products/rstudio/download/
 
