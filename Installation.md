@@ -27,7 +27,9 @@ To test the package has been loaded, try running the following commands to obtai
 
     fname <- system.file("extdata", "philips_spar_sdat_WS.SDAT", package = "spant")
     mrs_data <- read_mrs(fname, format = "spar_sdat")
-    plot(mrs_data)
+    plot(mrs_data, xlim = c(5, 0.5))
+
+![](https://github.com/martin3141/spant/blob/master/README-import-1.png)
 
 At this stage the package is installed, to get a full listing of spant functions type:
 
