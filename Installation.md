@@ -19,7 +19,7 @@ Alternatively, you can obtain the development version directly from GitHub (requ
     install.packages("devtools")
     devtools::install_github("martin3141/spant")
 
-Each time you start a new R session you will need to load the spant package with the following console command:
+Finally, use the following command to load the spant library (this step needs to be repeated every time a fresh R session is started):
 
     library(spant)
 
