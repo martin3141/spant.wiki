@@ -16,7 +16,10 @@ You can now install the stable version of spant by entering the following comman
 
 Alternatively, you can obtain the development version directly from GitHub (requires the devtools package):
 
-install.packages("devtools")
-devtools::install_github("martin3141/spant")
+    install.packages("devtools")
+    devtools::install_github("martin3141/spant")
 
-Once spant is installed.
+Each time you start a new R session you will need to load the spant package with the following console command:
+
+    library(spant)
+
