@@ -23,9 +23,18 @@ Use the following command to load the spant library (this step needs to be repea
 
     library(spant)
 
-To test the package has been loaded try running the following commands to obtain a spectral plot:
+To test the package has been loaded, try running the following commands to obtain a spectral plot:
 
     fname <- system.file("extdata", "philips_spar_sdat_WS.SDAT", package = "spant")
     mrs_data <- read_mrs(fname, format = "spar_sdat")
     plot(mrs_data)
 
+You're done!
+
+To get a full listing of spant functions:
+
+    help(package=spant,help_type="html")
+
+further help is also provided in the package vignettes:
+
+    browseVignettes(package = "spant")
