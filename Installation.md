@@ -19,7 +19,13 @@ Alternatively, you can obtain the development version directly from GitHub (requ
     install.packages("devtools")
     devtools::install_github("martin3141/spant")
 
-Finally, use the following command to load the spant library (this step needs to be repeated every time a fresh R session is started):
+Use the following command to load the spant library (this step needs to be repeated every time a fresh R session is started):
 
     library(spant)
+
+To test the package has been loaded try running the following commands to obtain a spectral plot:
+
+    fname <- system.file("extdata", "philips_spar_sdat_WS.SDAT", package = "spant")
+    mrs_data <- read_mrs(fname, format = "spar_sdat")
+    plot(mrs_data)
 
