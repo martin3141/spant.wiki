@@ -4,7 +4,19 @@ To use spant, first install the latest version of R from:
 
 https://cran.rstudio.com/
 
-If you're new to R, I also recommend you also install RStudio - which gives a nice graphical interface for working with R scripts and packages:
+If you're new to R, I also recommend you install RStudio - which gives a nice graphical interface for working with R scripts and packages:
 
 https://www.rstudio.com/products/rstudio/download/
 
+On starting RStudio, you will see on console window on the left side of the application window.
+
+You can now install the stable version of spant by entering the following command in the console:
+
+    install.packages("spant")
+
+Alternatively, you can obtain the development version directly from GitHub (requires the devtools package):
+
+install.packages("devtools")
+devtools::install_github("martin3141/spant")
+
+Once spant is installed.
